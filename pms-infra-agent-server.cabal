@@ -16,10 +16,10 @@ build-type:         Simple
 extra-doc-files:    CHANGELOG.md
 
 common warnings
-    ghc-options: -Wall -threaded -XGADTs -XTypeFamilies
 
 library
     import:           warnings
+    default-extensions: GADTs TypeFamilies
     exposed-modules:
         PMS.Infra.Agent.Server.CoreModel.Type
         PMS.Infra.Agent.Server.CoreModel.TH

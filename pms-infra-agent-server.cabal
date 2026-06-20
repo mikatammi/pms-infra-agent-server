@@ -1,19 +1,34 @@
 cabal-version:      2.4
 name:               pms-infra-agent-server
-version:            0.0.1.0
-synopsis:           TCP server listener library for pty-mcp-server agent tools
-description:        Provides agent-server-* MCP tools: bind/listen/accept thread,
-                    event queue, read/write over accepted connections.
-homepage:           https://hackage.haskell.org/package/pty-mcp-server
-bug-reports:        https://github.com/phoityne/pty-mcp-server/issues
+
+-- The package version.
+-- See the Haskell package versioning policy (PVP) for standards
+-- guiding when and how versions should be incremented.
+-- https://pvp.haskell.org
+-- PVP summary:     +-+------- breaking API changes
+--                  | | +----- non-breaking API additions
+--                  | | | +--- code changes with no API change
+version:            0.0.2.0
+
+-- A short (one-line) description of the package.
+synopsis:           pms-infra-agent-server
+
+-- A longer description of the package.
+description:        README.md
+
 license:            Apache-2.0
 license-file:       LICENSE
 author:             phoityne.hs@gmail.com
 maintainer:         phoityne.hs@gmail.com
-copyright:          2024 phoityne.hs@gmail.com
-category:           System
+copyright:          2025-2026 phoityne.hs@gmail.com
+category:           AI
 build-type:         Simple
-extra-doc-files:    CHANGELOG.md
+homepage:           https://github.com/phoityne/pms-infra-agent-server
+bug-reports:        https://github.com/phoityne/pms-infra-agent-server/issues
+
+-- Extra doc files to be distributed with the package, such as a CHANGELOG or a README.
+extra-doc-files:    README.md,
+                    CHANGELOG.md
 
 common warnings
 
